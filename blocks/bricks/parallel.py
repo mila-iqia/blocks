@@ -285,8 +285,9 @@ class Merge(Parallel):
     input_names : list
         The input names.
     input_dims : list
-        The dictionary of input dimensions, keys are input names, values
-        are dimensions.
+        List of input dimensions in the same order as ``input_names``.
+        For example, with ``input_names=['a', 'b']``, ``input_dims=[3, 4]``
+        gives input ``a`` dimension 3 and input ``b`` dimension 4.
     output_dim : int
         The output dimension of the merged variables.
     prototype : :class:`~blocks.bricks.Feedforward`, optional
